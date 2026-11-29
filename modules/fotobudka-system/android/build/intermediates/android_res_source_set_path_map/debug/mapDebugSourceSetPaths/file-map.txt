@@ -1,0 +1,9 @@
+expo.modules.fotobudkasystem.fotobudka-system-pngs-0 C:\fb\modules\fotobudka-system\android\build\generated\res\pngs\debug
+expo.modules.fotobudkasystem.fotobudka-system-updated_navigation_xml-1 C:\fb\modules\fotobudka-system\android\build\generated\updated_navigation_xml\debug
+expo.modules.fotobudkasystem.fotobudka-system-mergeDebugResources-2 C:\fb\modules\fotobudka-system\android\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+expo.modules.fotobudkasystem.fotobudka-system-mergeDebugResources-3 C:\fb\modules\fotobudka-system\android\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+expo.modules.fotobudkasystem.fotobudka-system-debug-4 C:\fb\modules\fotobudka-system\android\build\intermediates\merged_res\debug\mergeDebugResources
+expo.modules.fotobudkasystem.fotobudka-system-debug-5 C:\fb\modules\fotobudka-system\android\build\intermediates\packaged_res\debug\packageDebugResources
+expo.modules.fotobudkasystem.fotobudka-system-debug-6 C:\fb\modules\fotobudka-system\android\src\debug\res
+expo.modules.fotobudkasystem.fotobudka-system-main-7 C:\fb\modules\fotobudka-system\android\src\main\res
+gradleHome-0 C:\Users\Tortzsu\.gradle

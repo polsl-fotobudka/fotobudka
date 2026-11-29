@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["FotobudkaSystemModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.fotobudkasystem.FotobudkaSystemModule"]
+  }
+}
